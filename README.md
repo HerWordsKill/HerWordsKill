@@ -25,8 +25,8 @@ Pony town's 𝗔𝗲𝗿𝗶𝘁𝗵 𝗚𝗮𝗶𝗻𝘀𝗯𝗼𝗿𝗼𝘂�
 <a href="https://github.com/title-town">title-town</a>, <a href="https://github.com/pt-walk-of-fame">pt-walk-of-fame</a> <br>
   <br>
 Pony town's 𝗣𝗿𝗼𝗺𝗽𝘁𝗼 𝗔𝗿𝗴𝗲𝗻𝘁𝘂𝗺 (𝗙𝗙𝗫𝗜𝗜𝗜 𝗩𝗲𝗿𝘀𝘂𝘀) <br>
-<a href="https://github.com/piddlesjet">piddlesjet</a> <br>
-<br>, <a href="https://github.com/bug-town">bug-town</a>
+<a href="https://github.com/piddlesjet">piddlesjet</a>, <a href="https://github.com/bug-town">bug-town</a> <br>
+<br>
 Pony town's 𝗔𝗸𝗶𝗿𝗮 (𝗧𝗼𝗴𝗮𝗶𝗻𝘂 𝗻𝗼 𝗖𝗵𝗶) <br>
 <a href="https://github.com/Knox-Event">Knox-Event</a> <br>
 <br>
